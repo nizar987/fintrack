@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "353807317997",
+    "project_id": "fintrack-app-afa6b"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353807317997:android:28939f941f9b2ab08245e4",
+        "android_client_info": {
+          "package_name": "com.nizar.fintrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnKQNCcUwvVa_3Gk5Ag-pw9L6tBO9IJVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>353807317997-g13fptjs207f212260l11tq42fspg9u5.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.353807317997-g13fptjs207f212260l11tq42fspg9u5</string>
+	<key>API_KEY</key>
+	<string>AIzaSy…IJVw</string>
+	<key>GCM_SENDER_ID</key>
+	<string>353807317997</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.nizar.fintrack</string>
+	<key>PROJECT_ID</key>
+	<string>fintrack-app-afa6b</string>
+	<key>IS_ADS_ENABLED</key>
+	<false/>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false/>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true/>
+	<key>IS_GCM_ENABLED</key>
+	<true/>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true/>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:353807317997:ios:4dfaf6c1f107e3a98245e4</string>
+</dict>
+</plist>
